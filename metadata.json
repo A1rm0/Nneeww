@@ -1,0 +1,8 @@
+{
+  "name": "TokFlow - Bulk Video Scheduler",
+  "description": "A professional-grade dashboard for bulk uploading and scheduling TikTok videos with AI-powered caption generation using Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
